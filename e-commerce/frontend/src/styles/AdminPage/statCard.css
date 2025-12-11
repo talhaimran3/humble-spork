@@ -1,0 +1,93 @@
+/* e-commerce/frontend/src/styles/AdminPage/statCard.css */
+/* Minimalist cards: Rounded, subtle shadows, color accents. */
+
+.stat-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+
+.stat-card-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.stat-info {
+  flex: 1;
+}
+
+.stat-title {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+  font-weight: 400;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 500;
+  color: #222;
+  margin: 0;
+}
+
+.stat-change {
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.positive {
+  color: #4caf50; /* Green for positive */
+}
+
+.negative {
+  color: #f44336; /* Red for negative */
+}
+
+.arrow-up,
+.arrow-down {
+  margin-right: 0.3rem;
+  font-weight: bold;
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.stat-icon.blue {
+  background-color: #2196f3;
+}
+
+.stat-icon.amber {
+  background-color: #ffc107;
+}
+
+.stat-icon.emerald {
+  background-color: #4caf50;
+}
+
+.stat-icon.orange {
+  background-color: #ff9800;
+}
+
+/* Responsive: Adjust font sizes */
+@media (max-width: 768px) {
+  .stat-value {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,18 @@
+.main-container3 { padding:3rem 0; background:#fff; }
+.categories-title {
+  font-size:1.7rem; font-weight:500; margin-bottom:1.5rem; text-align:center;
+}
+.categories-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+  gap:1.2rem;
+  max-width:1240px; margin:0 auto; padding:0 1rem;
+}
+.category-link {
+  background:#111; color:#fff; padding:1.2rem .8rem;
+  text-align:center; text-decoration:none; font-weight:500;
+  border-radius:4px; transition:background .25s,transform .2s;
+}
+.category-link:hover {
+  background:#333; transform:translateY(-3px);
+}

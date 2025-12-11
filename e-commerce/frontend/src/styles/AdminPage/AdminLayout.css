@@ -1,0 +1,24 @@
+/* e-commerce/frontend/src/styles/AdminPage/AdminLayout.css */
+/* Overall layout: Flex for sidebar + main, responsive. */
+
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f4f4; /* Neutral background */
+}
+
+.admin-main {
+  width: 98%;
+  padding-left: 0;
+  transition: padding-left 0.3s ease;
+}
+
+.admin-content {
+  padding: 2rem;
+}
+
+/* On desktop, adjust for fixed sidebar */
+@media (min-width: 768px) {
+}
+
+/* Responsive mobile adjustments already handled in Sidebar.css */

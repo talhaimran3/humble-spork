@@ -1,0 +1,90 @@
+/* e-commerce/frontend/src/styles/AdminPage/ProductsByCategory.css */
+/* Minimalist chart and list: Spacious, clean. */
+
+.container {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.count {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.chart-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.list-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.index {
+  font-size: 1rem;
+  color: #888;
+  width: 10%;
+}
+
+.name {
+  font-size: 1rem;
+  color: #333;
+  flex: 1;
+}
+
+.badge {
+  padding: 0.3rem 0.8rem;
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.loading {
+  text-align: center;
+  color: #888;
+}
+
+/* Responsive: Stack grid on mobile */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 1rem;
+  }
+}

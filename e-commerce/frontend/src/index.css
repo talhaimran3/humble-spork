@@ -1,0 +1,16 @@
+/* -------------------------------------------------
+   Grovemade-style black & white reset
+   ------------------------------------------------- */
+*, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+html { font-size:100%; scroll-behavior:smooth; }
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height:1.6;
+  color:#111;
+  background:#fff;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* Utility */
+.container { max-width:1240px; margin:0 auto; padding:0 1rem; }
+.text-center { text-align:center; }

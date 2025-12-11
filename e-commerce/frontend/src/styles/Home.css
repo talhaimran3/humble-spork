@@ -1,0 +1,17 @@
+/* Home Container Styles */
+.home-container {
+  /* width: 100%; */
+  min-height: 100vh;
+}
+
+/* Responsive spacing for containers */
+@media (max-width: 768px) {
+  .home-container {
+    padding: 0;
+  }
+}
+
+/* Ensure no horizontal overflow */
+.home-container {
+  overflow-x: hidden;
+}

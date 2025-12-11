@@ -1,0 +1,141 @@
+/* e-commerce/frontend/src/styles/MainContainer2.css */
+.main-container2 { 
+  padding: 3rem 0; 
+  background: #fafafa; 
+}
+
+.main-container2 h1 {
+  font-size: 1.8rem; 
+  font-weight: 500; 
+  letter-spacing: .05em;
+  text-transform: uppercase; 
+  margin-bottom: 1.5rem; 
+  text-align: center;
+}
+
+.swipers-container { 
+  max-width: 1240px; 
+  margin: 0 auto; 
+  padding: 0 1rem; 
+}
+
+.custom-swiper {
+  height: 40vh;               /* 40 vh */
+  --swiper-pagination-color: #111;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.slide-content {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.swiper-image { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  transition: transform 0.3s ease;
+}
+
+.slide-content:hover .swiper-image {
+  transform: scale(1.05);
+}
+
+/* Product Overlay Styles */
+.product-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.slide-content:hover .product-overlay {
+  transform: translateY(0);
+}
+
+.product-overlay h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0 0 5px 0;
+}
+
+.product-reviews {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* No Products State */
+.no-products {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f9fa;
+  color: #666;
+  font-size: 1.1rem;
+  height: 100%;
+}
+
+/* Loading State */
+.swiper-loading {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-container2 {
+    padding: 2rem 0;
+  }
+  
+  .main-container2 h1 {
+    font-size: 1.5rem;
+  }
+  
+  .custom-swiper {
+    height: 35vh;
+  }
+  
+  .product-overlay {
+    padding: 15px;
+  }
+  
+  .product-overlay h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-swiper {
+    height: 30vh;
+  }
+  
+  .product-overlay {
+    padding: 12px;
+  }
+  
+  .product-overlay h3 {
+    font-size: 1rem;
+  }
+  
+  .product-price {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,108 @@
+/* e-commerce/frontend/src/styles/AdminPage/RecentOrders.css */
+/* Minimalist table: Clean lines, subtle borders, hover effects. */
+
+.recent-orders {
+  margin-top: 3rem;
+  padding: 1.5rem;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.recent-orders__title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.recent-orders__table-wrapper {
+  overflow-x: auto;
+}
+
+.recent-orders__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-orders__table th,
+.recent-orders__table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.recent-orders__table th {
+  font-weight: 500;
+  color: #666;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.recent-orders__table tr:hover {
+  background-color: #f0f0f0;
+}
+
+.recent-orders__status {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.recent-orders__status--pending {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.recent-orders__status--completed {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+/* Add more status colors as needed */
+
+.recent-orders__pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  gap: 0.5rem;
+}
+
+.pagination-item,
+.pagination-prev,
+.pagination-next {
+  background: none;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #666;
+  transition: color 0.2s ease;
+}
+
+.pagination-item:hover,
+.pagination-prev:hover,
+.pagination-next:hover {
+  color: #222;
+}
+
+.pagination-cursor {
+  font-weight: bold;
+  color: #222;
+  border-bottom: 2px solid #222;
+}
+
+.pagination-ellipsis {
+  color: #666;
+}
+
+/* Responsive: Scrollable table on mobile */
+@media (max-width: 768px) {
+  .recent-orders {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,378 @@
+/* Navbar.css */
+
+/* ===== TOP BAR ===== */
+.top-bar {
+  background: #2c5530; /* Dark green accent */
+  color: white;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* ===== MAIN NAVBAR ===== */
+.navbar {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ===== LOGO ===== */
+.logo {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 1002; /* Ensure logo is above overlay */
+}
+
+.logo-text {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: -0.5px;
+}
+
+.logo-subtitle {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+  margin-top: -3px;
+}
+
+/* ===== DESKTOP NAVIGATION ===== */
+.desktop-nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-left: auto;
+  margin-right: 2rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 0;
+  position: relative;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #2c5530; /* Dark green accent */
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #2c5530;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ===== BADGES ===== */
+.new-badge {
+  position: relative;
+  color: #2c5530;
+  font-weight: 600;
+}
+
+.new-badge::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  right: -10px;
+  width: 8px;
+  height: 8px;
+  background: #ff6b6b;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.sale-badge {
+  color: #ff6b6b;
+  font-weight: 600;
+}
+
+/* ===== USER WELCOME & LOGOUT ===== */
+.user-welcome {
+  color: #2c5530;
+  font-weight: 600;
+  cursor: default;
+}
+
+.user-welcome:hover {
+  color: #2c5530 !important;
+}
+
+.user-welcome::after {
+  display: none;
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ff6b6b;
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+
+.logout-btn:hover {
+  color: #ff4757;
+}
+
+/* ===== MOBILE MENU BUTTON ===== */
+.menu-btn {
+  display: none;
+  cursor: pointer;
+  padding: 0.5rem;
+  z-index: 1002; /* Ensure button is above overlay */
+  background: none;
+  border: none;
+}
+
+.hamburger {
+  width: 24px;
+  height: 20px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hamburger span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #333;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.hamburger.open span:nth-child(1) {
+  transform: translateY(9px) rotate(45deg);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-9px) rotate(-45deg);
+}
+
+/* ===== MOBILE NAVIGATION ===== */
+.mobile-nav {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 300px;
+  height: 100vh;
+  background: white;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+  transition: right 0.3s ease;
+  z-index: 1001;
+  overflow-y: auto;
+  padding-top: 80px; /* Space for top bar and navbar */
+}
+
+.mobile-nav.open {
+  right: 0;
+}
+
+.mobile-nav-content {
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mobile-nav-link {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: color 0.2s ease;
+  text-align: left;
+  background: none;
+  border: none;
+  font-family: inherit;
+}
+
+.mobile-nav-link:hover {
+  color: #2c5530;
+}
+
+.mobile-nav-link:last-child {
+  border-bottom: none;
+}
+
+.mobile-nav-divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 1rem 0;
+}
+
+.mobile-user-info {
+  padding: 0.8rem 0;
+  color: #2c5530;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+/* ===== MOBILE MENU OVERLAY ===== */
+.mobile-nav-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.mobile-nav-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1024px) {
+  .desktop-nav {
+    gap: 1rem;
+    margin-right: 1rem;
+  }
+  
+  .nav-link {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-main {
+    padding: 1rem;
+    position: relative;
+    z-index: 1002;
+  }
+  
+  .desktop-nav {
+    display: none;
+  }
+  
+  .menu-btn {
+    display: block;
+  }
+  
+  .logo-text {
+    font-size: 1.5rem;
+  }
+  
+  .logo-subtitle {
+    font-size: 0.8rem;
+  }
+  
+  /* Prevent body scroll when menu is open */
+  body.menu-open {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobile-nav {
+    width: 280px;
+  }
+  
+  .mobile-nav-content {
+    padding: 1rem;
+  }
+  
+  .top-bar p {
+    font-size: 0.75rem;
+    padding: 8px 1rem;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 360px) {
+  .mobile-nav {
+    width: 100%;
+  }
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== ADMIN LINK STYLING ===== */
+.admin-link {
+  background: #2c5530;
+  color: white !important;
+  padding: 0.5rem 1rem !important;
+  border-radius: 4px;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.admin-link:hover {
+  background: #244327;
+  color: white !important;
+}
+
+/* Mobile logout button styling */
+.mobile-logout-btn {
+  text-align: left;
+  width: 100%;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #ff6b6b;
+  padding: 0.8rem 0;
+  cursor: pointer;
+  border-bottom: 1px solid #f0f0f0;
+  transition: color 0.2s ease;
+}
+
+.mobile-logout-btn:hover {
+  color: #ff4757;
+}

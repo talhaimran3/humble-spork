@@ -1,0 +1,337 @@
+/* src/styles/ProductListPage/ProductList.css */
+
+/* ========================================
+   Global Variables (GrooveMade/Nomad style)
+   ======================================== */
+:root {
+  --font-primary: "Neue Montreal", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Neue Montreal Medium", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-text: #1a1a1a;
+  --color-text-light: #555;
+  --color-bg: #fafafa;
+  --color-border: #e5e5e5;
+  --color-accent: #000000;
+  --color-accent-hover: #333;
+  --radius: 12px;
+  --shadow-sm: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 10px 40px rgba(0, 0, 0, 0.08);
+  --transition: all 0.24s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ========================================
+   Layout & Page
+   ======================================== */
+.product-list-page,
+.headphones-page {
+  background: var(--color-bg);
+  min-height: 100vh;
+  padding-bottom: 6rem;
+  font-family: var(--font-primary);
+  color: var(--color-text);
+}
+
+.page-header {
+  text-align: center;
+  padding: 5rem 2rem 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.page-header h1 {
+  font-family: var(--font-heading);
+  font-size: 3.2rem;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  margin: 0 0 0.8rem;
+}
+
+.page-header p {
+  font-size: 1.15rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+/* ========================================
+   Search Bar (GrooveMade style)
+   ======================================== */
+.search-box {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+  position: relative;
+}
+
+.search-input {
+  width: 100%;
+  padding: 1.1rem 1.5rem 1.1rem 3.2rem;
+  font-size: 1.1rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 50px;
+  background: white;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.06);
+}
+
+.search-icon {
+  position: absolute;
+  left: 3.2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.3rem;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* ========================================
+   Active Filter Tags
+   ======================================== */
+.active-filters {
+  max-width: 1000px;
+  margin: 1.5rem auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.active-filters-label {
+  font-weight: 500;
+  margin-right: 0.5rem;
+  color: var(--color-text-light);
+}
+
+.filter-tag {
+  background: white;
+  border: 1.5px solid var(--color-border);
+  border-radius: 50px;
+  padding: 0.45rem 0.9rem 0.45rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.filter-tag button {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: #999;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.filter-tag button:hover {
+  background: #f0f0f0;
+  color: #000;
+}
+
+/* ========================================
+   Filter Controls (Horizontal, Nomad-style)
+   ======================================== */
+.filter-controls {
+  max-width: 1000px;
+  margin: 2.5rem auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: end;
+  justify-content: space-between;
+  background: white;
+  padding: 1.8rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--color-border);
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 180px;
+}
+
+.filter-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--color-text-light);
+}
+
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.price-input {
+  width: 100px;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.price-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.price-separator {
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+
+.filter-select,
+.sort-select {
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+  background: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.filter-select:focus,
+.sort-select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.reset-filters-btn {
+  padding: 0.75rem 1.8rem;
+  background: var(--color-accent);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.8px;
+}
+
+.reset-filters-btn:hover {
+  background: var(--color-accent-hover);
+  transform: translateY(-1px);
+}
+
+/* ========================================
+   Products Grid
+   ======================================== */
+.products-grid {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+/* ========================================
+   States
+   ======================================== */
+.empty-state,
+.error-state,
+.loading-state {
+  text-align: center;
+  padding: 6rem 2rem;
+  color: var(--color-text-light);
+}
+
+.empty-state h3,
+.error-state h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.retry-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 2rem;
+  background: var(--color-accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ========================================
+   Pagination (Minimal & Elegant)
+   ======================================== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin: 4rem 0 2rem;
+  font-size: 1.05rem;
+}
+
+.pagination-btn {
+  padding: 0.8rem 1.8rem;
+  background: white;
+  border: 1.5px solid var(--color-border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.pagination-btn:hover:not(:disabled) {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.page-info {
+  font-weight: 500;
+  color: var(--color-text-light);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filter-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .filter-group {
+    min-width: auto;
+  }
+  
+  .price-inputs {
+    justify-content: center;
+  }
+  
+  .page-header h1 {
+    font-size: 2.6rem;
+  }
+}

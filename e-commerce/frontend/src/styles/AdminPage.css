@@ -1,0 +1,172 @@
+.admin-sales {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.admin-sales h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.products-list h2 {
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.product-item:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-item.on-sale {
+  border-left: 4px solid #28a745;
+  background: #f8fff9;
+}
+
+.product-info h3 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.original-price {
+  margin: 4px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.sale-info {
+  color: #28a745 !important;
+  font-weight: bold;
+  margin: 4px 0 0 0 !important;
+}
+
+.product-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sale-setup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.discount-input {
+  width: 60px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.discount-input:focus {
+  outline: none;
+  border-color: #28a745;
+}
+
+.sale-setup span {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.sale-active {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.current-discount {
+  background: #28a745;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.btn-sale, .btn-remove {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-sale {
+  background: #28a745;
+  color: white;
+}
+
+.btn-sale:hover:not(:disabled) {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+.btn-sale:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-remove {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-remove:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .admin-sales {
+    padding: 15px;
+  }
+  
+  .product-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .product-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .sale-setup, .sale-active {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
